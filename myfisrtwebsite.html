@@ -4,54 +4,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Aashu | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <nav>
-        <h2>MyPortfolio</h2>
+        <h2>Aashu Portfolio</h2>
+
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
+
+        <button id="themeBtn">🌙 Dark Mode</button>
     </nav>
 
     <section id="home">
         <h1>Hello, I'm Aashu 👋</h1>
-        <h2>I'm a CSE AIML Student</h2>
+
+        <h2>
+            I'm a <span id="typing"></span>
+        </h2>
+
         <p>Welcome to my personal website!</p>
-        <button onclick="showMessage()">Click Me</button>
+
+        <h3 id="clock"></h3>
+
+        <button onclick="showMessage()">Say Hello</button>
     </section>
 
     <section id="about">
         <h2>About Me</h2>
+
         <p>
-            I am a B.Tech Computer Science student
-            specializing in Artificial Intelligence
-            and Machine Learning.
+            I am a B.Tech CSE AIML student.
+            I love learning programming and
+            developing websites.
         </p>
     </section>
 
     <section id="skills">
         <h2>My Skills</h2>
-        <div class="skills">
-            <div>HTML</div>
-            <div>CSS</div>
-            <div>Python</div>
-            <div>JavaScript</div>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="progress">
+                <div class="bar" data-width="90%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="progress">
+                <div class="bar" data-width="75%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Python</p>
+            <div class="progress">
+                <div class="bar" data-width="65%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="progress">
+                <div class="bar" data-width="40%"></div>
+            </div>
         </div>
     </section>
 
     <section id="contact">
         <h2>Contact Me</h2>
-        <p>Email: yourmail@example.com</p>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                placeholder="Enter your name">
+
+            <input type="email" id="email"
+                placeholder="Enter your email">
+
+            <textarea id="message"
+                placeholder="Write your message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="result"></p>
     </section>
 
     <footer>
-        <p>© 2026 My Portfolio | Made by Aashu</p>
+        <p> 2026 Aashu | My Portfolio</p>
     </footer>
 
     <script src="script.js"></script>
