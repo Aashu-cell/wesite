@@ -9,6 +9,7 @@ body {
     font-family: Arial, sans-serif;
     background: #f4f4f4;
     color: #333;
+    transition: 0.3s;
 }
 
 nav {
@@ -18,6 +19,8 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 nav ul {
@@ -57,25 +60,48 @@ button {
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    margin-top: 20px;
+    margin: 10px;
 }
 
 button:hover {
     background: #0056b3;
 }
 
-.skills {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
+.skill {
+    width: 70%;
+    margin: 20px auto;
+    text-align: left;
 }
 
-.skills div {
-    background: white;
-    padding: 25px;
+.progress {
+    background: #ccc;
+    height: 15px;
     border-radius: 10px;
-    box-shadow: 0 2px 8px #ccc;
+    overflow: hidden;
+}
+
+.bar {
+    background: #007bff;
+    width: 0;
+    height: 100%;
+    transition: width 1.5s;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
 }
 
 footer {
@@ -85,10 +111,23 @@ footer {
     padding: 20px;
 }
 
-@media (max-width: 600px) {
+/* Dark Mode */
+.dark {
+    background: #181818;
+    color: white;
+}
+
+.dark #home {
+    background: #292929;
+}
+
+.dark .skills div {
+    background: #333;
+}
+
+@media(max-width: 600px) {
     nav {
         flex-direction: column;
-        gap: 15px;
     }
 
     nav ul {
@@ -96,6 +135,14 @@ footer {
         justify-content: center;
     }
 
+    h1 {
+        font-size: 30px;
+    }
+
+    .skill {
+        width: 90%;
+    }
+}
     h1 {
         font-size: 30px;
     }
